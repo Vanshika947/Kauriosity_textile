@@ -27,7 +27,7 @@ if 'texture_analysis' not in st.session_state:
 
 # --- CONFIGURATION & STYLING ---
 st.set_page_config(
-    page_title="Kauriosity | TextileNet + Shopping",
+    page_title="AI- Powered Textile",
     page_icon="🧶",
     layout="wide",
 )
@@ -183,7 +183,7 @@ def get_dataset_samples(fabric_name):
     return [os.path.join(fabric_dir, img) for img in images[:4]]
 
 # --- UI LAYOUT ---
-st.title("🧶 Kauriosity: Smart Textile Upcycler")
+st.title("🧶 AI- Powered Textile Waste Upcycling designer")
 st.markdown("Specialized Detection with TextileNet & AI-Powered Shopping Recommendations.")
 
 with st.sidebar:
